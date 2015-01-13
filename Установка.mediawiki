@@ -4,3 +4,6 @@
  create user 'prtl'@'localhost' identified by 'Y3MAeX';
 
  grant all privileges on portal.* to 'prtl'@'localhost' with grant option;
+
+ flush privileges;
+== ==
