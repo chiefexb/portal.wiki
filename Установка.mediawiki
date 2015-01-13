@@ -1,0 +1,4 @@
+==Создание чистой базы==
+ create database portal character set utf8;
+ create user 'prtl'@'localhost' identified by 'Y3MAeX';
+ grant all privileges on portal.* to 'prtl'@'localhost' with grant option;
